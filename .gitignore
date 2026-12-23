@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+deploy/index.html
+deploy/nginx.conf
+deploy/nginx-remind.conf
+deploy/strip_inline_server.py
+*.bak

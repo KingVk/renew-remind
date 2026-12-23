@@ -1,0 +1,17 @@
+[Unit]
+Description=Personal VPS and domain renewal reminder
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/renew-remind
+Environment=REMIND_HOST=127.0.0.1
+Environment=REMIND_PORT=8787
+Environment=REMIND_BASE_PATH=/remind
+# Environment=REMIND_PUBLIC_ORIGIN=https://example.com
+ExecStart=/usr/bin/python3 /opt/renew-remind/app.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
